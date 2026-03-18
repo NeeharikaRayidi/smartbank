@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pkl
+*.db
+
+# Dataset
+creditcard.csv
+
+# Node
+node_modules/
+
+# Vite
+dist/
